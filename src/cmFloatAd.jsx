@@ -11,6 +11,8 @@
  * injected via a <style> tag when the component renders. If you add or
  * change styling for this component, edit CM_FLOAT_AD_CSS here - do not
  * move any of it into app.css or another shared stylesheet.
+ * 
+ * NOTE: This comnponent has been customised to credit a different author (Alex Upcroft) and to use a different email address (
  *
  * @param {Object} props
  * @param {string} [props.color='#334155']   - Text / icon colour.
